@@ -9,8 +9,6 @@
 3. Go to General tab and change Signing category
 - You need a Apple develop ID & password
 
-[[https://github.com/Wizcorp/WebViewForUnity3D/blob/master/MarkdownImages/Image02.png]]
-
 4. Add Webkit.framework in the general tab
 
 [[https://github.com/Wizcorp/WebViewForUnity3D/blob/master/MarkdownImages/Image03.png]]
