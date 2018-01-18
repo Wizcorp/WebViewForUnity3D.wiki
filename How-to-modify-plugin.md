@@ -13,8 +13,8 @@ If you want to make some changes please read this manual.
 
 # Android
 
-1. Get Android webview plugin from gitlab (https://gitlab.wizcorp.net/kjmin/webviewAndroidPlugin)
-2. Modify java file
+1. Get Android webview plugin from following link, https://github.com/Wizcorp/WebviewAndroidPlugin
+2. Open and modify it
 3. Build android project with android studio
 - By clicking hammer button on the top menu bar (WebView:app [exportjar])
 [[https://github.com/Wizcorp/WebViewForUnity3D/blob/master/MarkdownImages/Image04.png]]
