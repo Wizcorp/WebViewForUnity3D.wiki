@@ -26,7 +26,6 @@ If you want to make some changes please read this manual.
 [[https://github.com/Wizcorp/WebViewForUnity3D/blob/master/MarkdownImages/Image06.png]]
 
 6. Build apk file with Unity3D
-
-[[https://github.com/Wizcorp/WebViewForUnity3D/blob/master/MarkdownImages/Image07.png]]
+<img src="https://github.com/Wizcorp/WebViewForUnity3D/blob/master/MarkdownImages/Image07.png" height="400" />
 
 7. Test (Use AVD or real android device)
