@@ -1,6 +1,6 @@
 # How to build a plugin for iOS
 
-1. Build iOS with Unity3D
+1. Set platform as iOS and build
 
 [[https://github.com/Wizcorp/WebViewForUnity3D/blob/master/MarkdownImages/Image01.png]]
 
